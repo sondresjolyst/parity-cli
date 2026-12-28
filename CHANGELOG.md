@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.7](https://github.com/sondresjolyst/parity-cli/compare/v0.9.6...v0.9.7) (2026-12-27)
+
+
+### Dependencies
+
+* **uv:** update uv_build from ==0.13.15 to ==0.14.0 ([c9e257a](https://github.com/sondresjolyst/parity-cli/commit/c9e257af3fcc26df4477af3c6907a84ec196b655))
+
 ## [0.9.6](https://github.com/sondresjolyst/parity-cli/compare/v0.9.5...v0.9.6) (2026-12-20)
 
 
